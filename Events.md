@@ -1,3 +1,4 @@
+# Event Creation
 ## Creating Event class and EventListener interface
 _Example will be a entity death event_
 
@@ -48,3 +49,33 @@ public class Listener implements EntityDeathEventListener {
 
 }
 ```
+
+
+# Existing Events
+## Entity
+*EntityAggroEvent
+Called whenever an enemy becomes aggravated onto a player
+*EntityCollisionEvent
+Called whenever an entity collides with another entity (Only called to the 2 entities)
+*EntityDamagedEvent
+Called whenever an entity is damaged
+*EntityDeathEvent
+Called whenever an entity dies
+
+## Collectibles
+*CoinCollectedEvent
+Called whenever a coin is picked up
+
+## Player
+*PlayerAttackEvent
+Called whenever a player starts an attack
+*PlayerDamageEvent
+Called whenever a player deals damage to an entity
+*PlayerMoveEvent
+Called whenever a player moves
+*PlayerStaminaUseEvent
+Called whenever a players' stamina is used
+
+## Waves
+*WaveEndEvent
+Called whenever a wave ends
