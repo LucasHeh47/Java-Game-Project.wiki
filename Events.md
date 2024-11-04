@@ -22,6 +22,7 @@ public class EntityDeathEvent implements GameEvent {
 public interface EntityDeathEventListener {
    void onEntityDeath(EntityDeathEvent e);
 }
+```
 
 ## Creating and dispatching an event
 ```
@@ -46,3 +47,4 @@ public class Listener implements EntityDeathEventListener {
    }
 
 }
+```
