@@ -1,5 +1,3 @@
-## Creating Enemies
-
 ### Creating the class
 ```
 public class EnemyName extends Enemy {
