@@ -63,7 +63,7 @@ Called whenever an entity is damaged
 Called whenever an entity dies
 
 ## Collectibles
-*CoinCollectedEvent
+* CoinCollectedEvent
 Called whenever a coin is picked up
 
 ## Player
