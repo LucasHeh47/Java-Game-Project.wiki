@@ -53,13 +53,13 @@ public class Listener implements EntityDeathEventListener {
 
 # Existing Events
 ## Entity
-*EntityAggroEvent
+* EntityAggroEvent
 Called whenever an enemy becomes aggravated onto a player
-*EntityCollisionEvent
+* EntityCollisionEvent
 Called whenever an entity collides with another entity (Only called to the 2 entities)
-*EntityDamagedEvent
+* EntityDamagedEvent
 Called whenever an entity is damaged
-*EntityDeathEvent
+* EntityDeathEvent
 Called whenever an entity dies
 
 ## Collectibles
@@ -67,15 +67,15 @@ Called whenever an entity dies
 Called whenever a coin is picked up
 
 ## Player
-*PlayerAttackEvent
+* PlayerAttackEvent
 Called whenever a player starts an attack
-*PlayerDamageEvent
+* PlayerDamageEvent
 Called whenever a player deals damage to an entity
-*PlayerMoveEvent
+* PlayerMoveEvent
 Called whenever a player moves
-*PlayerStaminaUseEvent
+* PlayerStaminaUseEvent
 Called whenever a players' stamina is used
 
 ## Waves
-*WaveEndEvent
+* WaveEndEvent
 Called whenever a wave ends
