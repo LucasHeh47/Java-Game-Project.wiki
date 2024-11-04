@@ -1,7 +1,7 @@
 ## Creating Enemies
 
 ### Creating the class
-`
+```
 public class EnemyName extends Enemy {
 
    private final int WAVES_STARTING_ROUND = 0; // Wave in which enemy will start spawning
@@ -18,7 +18,7 @@ public class EnemyName extends Enemy {
    }
 
 }
-`
+```
 
 ### Initializing Enemies
 `
